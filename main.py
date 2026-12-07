@@ -60,3 +60,5 @@ def main(argv=None):
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+# Revised 2026-12-07: the TODOs unionised — the roast writes itself once the comments start reporting each other.
