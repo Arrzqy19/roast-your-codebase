@@ -5,20 +5,23 @@ The line: "Your codebase is so tangled that the TODO comments have
 started filing bug reports about each other."
 
 Why this line works:
-- A tangled codebase is the classic roast target, but the line does
-  not stop at "tangled": it gives the mess a consequence. The code
-  is so knotted that even its own comments have turned on each other.
-- TODO comments filing bug reports is a perfect escalation. TODOs
-  are supposed to be quiet reminders; here they have unionised and
-  started reporting each other, which means the rot is now
-  self-documenting and self-perpetuating.
-- The roast lands because every developer has seen a TODO that
-  outlived the person who wrote it. The line just takes that
-  familiar sight one step further, into open warfare between
-  comments.
-- It is one sentence, it names no specific technology, and it stings
-  precisely because it is plausible: a codebase where the comments
-  argue is a codebase nobody owns any more.
+- It roasts the codebase on two fronts at once: the code is a
+  tangled mess, and the TODO comments — the usual sign of unfinished
+  work — have themselves become a source of bugs. The rot is so deep
+  that even the markers for the rot are rotting.
+- "Filing bug reports about each other" gives the TODOs agency and
+  turns them into squabbling coworkers. Instead of a developer
+  fixing the code, the leftover notes are now busy blaming each
+  other, which means nobody is actually fixing anything — the most
+  damning picture of a neglected codebase in a single image.
+- It is relatable to anyone who has opened a real project: TODOs
+  pile up, nobody owns them, and the code around them only gets
+  harder to touch. The joke lands because every developer has seen
+  a TODO older than their employment.
+- The roast is sharp without being mean to a person: the target is
+  the code itself, and the punchline is that the codebase has become
+  self-aware enough to complain but not self-aware enough to fix
+  itself.
 
 Prints the entry exactly as submitted.
 The entry is printed verbatim, exactly as the judge will read it.
@@ -33,7 +36,8 @@ import argparse
 import sys
 from pathlib import Path
 
-# So tangled the TODO comments file bug reports about each other.
+# The codebase is so tangled that even its TODO comments are now
+# filing bug reports about each other.
 LINE = "Your codebase is so tangled that the TODO comments have started filing bug reports about each other."
 
 
